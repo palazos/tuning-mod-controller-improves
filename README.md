@@ -16,7 +16,7 @@ runtime.jar          # classes.dex (ControllerSidebar, plugin)
 
 No native libraries. The profile editor and the sidebar layout stay in the product APK. Without this module, Ludashi's controls behavior is what runs.
 
-The description in `module.json` starts with the reference text Dildo.
+The description in `module.json` starts with the reference text Dildo Controller Impl.
 
 ## Product wiring
 
