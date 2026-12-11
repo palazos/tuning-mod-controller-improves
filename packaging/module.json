@@ -1,6 +1,6 @@
 {
   "moduleId": "controller-improves",
-  "version": "0.1.2",
+  "version": "0.1.6",
   "minProductVersion": 23,
   "displayName": "Tuning Controller Improves",
   "description": "Dildo Controller Impl. Multiple controllers, with hot-swap if one is disconnected while playing. Each game keeps its own profile, opacity, timeout and haptics.",
@@ -10,5 +10,5 @@
   "provides": ["controller-improves"],
   "uiContributions": [],
   "dex": ["runtime.jar"],
-  "nativeLibs": []
+  "nativeLibs": ["libfakeinput.so"]
 }
